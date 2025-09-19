@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: url('../assests/64.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  box-shadow: inset 10px 10px 20px rgba(255, 255, 255, 0.1),
+              inset -10px -10px 20px rgba(0, 0, 0, 0.2),
+              10px 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.circle {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+svg {
+  width: 150px;
+  height: 150px;
+  transform: rotate(-90deg);
+}
+
+circle {
+  fill: none;
+  stroke-width: 15;
+  stroke-linecap: round;
+}
+
+circle:first-child {
+  stroke: rgba(255, 255, 255, 0.2);
+}
+
+#progress {
+  stroke: #00ffcc;
+  stroke-dasharray: 440;
+  stroke-dashoffset: 440;
+  transition: stroke-dashoffset 0.3s linear;
+}
+
+.number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 5px #00ffcc;
+}
